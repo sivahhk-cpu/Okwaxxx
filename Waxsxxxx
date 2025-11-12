@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Motivation Site</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex flex-col items-center justify-center h-screen bg-gray-900 text-white">
+  <h1 class="text-3xl font-bold mb-8">Choose an Option</h1>
+
+  <div class="space-x-4">
+    <button id="btn1" class="px-6 py-3 bg-blue-600 rounded-2xl hover:bg-blue-700 transition">
+      +2
+    </button>
+    <button id="btn2" class="px-6 py-3 bg-green-600 rounded-2xl hover:bg-green-700 transition">
+      Physique
+    </button>
+  </div>
+
+  <p id="message" class="mt-8 text-xl opacity-0 transition-opacity duration-500"></p>
+
+  <script>
+    const message = document.getElementById("message");
+    const buttons = document.querySelectorAll("button");
+
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        message.textContent = "You can do it bro, trust me 💪";
+        message.classList.remove("opacity-0");
+        message.classList.add("opacity-100");
+      });
+    });
+  </script>
+</body>
+</html>
